@@ -504,6 +504,12 @@ One place to find this is e.g. :-
 
 (As POLE_LAT and POLE_LON).
 
+Or can get from the cube -
+
+        pole_lat = cube.coord("grid_latitude").coord_system.grid_north_pole_latitude
+        pole_lon = cube.coord("grid_latitude").coord_system.grid_north_pole_longitude
+
+
 
 ## Comparing different suites on monsoon (differences between suites)
 
